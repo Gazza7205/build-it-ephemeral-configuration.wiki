@@ -1,1 +1,1 @@
-# Welcome to the build-it-ephemeral-configuration wiki!
+Welcome to the build-it-ephemeral-configuration wiki!
